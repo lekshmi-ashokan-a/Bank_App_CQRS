@@ -1,0 +1,433 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\mapping profiles\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\mapping profiles\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|solutionrelative:abcdbankapplication.api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\commands\\createcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\commands\\createcustomercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\abcdbankapplication.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\abcdbankapplication.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.api\\abcdbankapplication.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|solutionrelative:abcdbankapplication.api\\abcdbankapplication.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|solutionrelative:abcdbankapplication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.infrastructure\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|solutionrelative:abcdbankapplication.infrastructure\\persistenceserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3F75AC2-595C-45CB-9DF5-68706F99EEA6}|ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj|solutionrelative:abcdbankapplication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|solutionrelative:abcdbankapplication.infrastructure\\repository\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\applicationserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\applicationserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\queries\\getcustomerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\queries\\getcustomerquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\constants\\statuscode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\constants\\statuscode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.application\\wrappers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DEF29A9-DF75-40D9-A524-318235B9F1C3}|ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj|solutionrelative:abcdbankapplication.application\\wrappers\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\persistance\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\persistance\\iaccountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\persistance\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\persistance\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\entities\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\abcdbankapplication.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\abcdbankapplication.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|solutionrelative:abcdbankapplication.infrastructure\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\persistance\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\persistance\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.domain\\persistance\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{618EE290-FB71-49CB-978F-A5948426A1C3}|ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj|solutionrelative:abcdbankapplication.domain\\persistance\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.infrastructure\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|solutionrelative:abcdbankapplication.infrastructure\\bankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|d:\\experion 2025\\specialization\\dotnet\\cqrs\\cqrs-full implementation\\abcdbankapplication\\abcdbankapplication.infrastructure\\abcdbankapplication.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8685F0AC-8C2F-4944-8F78-B01E1E6E7419}|ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj|solutionrelative:abcdbankapplication.infrastructure\\abcdbankapplication.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ABCDBankApplication.Application.csproj",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj",
+              "RelativeToolTip": "ABCDBankApplication.Application\\ABCDBankApplication.Application.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T05:25:26.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Entities\\Customer.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:43:09.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateCustomerCommand.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Commands\\CreateCustomerCommand.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\Commands\\CreateCustomerCommand.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Commands\\CreateCustomerCommand.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\Commands\\CreateCustomerCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:24:54.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Api\\Controllers\\CustomerController.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ABCDBankApplication.Api\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:50:10.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerProfile.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Mapping Profiles\\CustomerProfile.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\Mapping Profiles\\CustomerProfile.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Mapping Profiles\\CustomerProfile.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\Mapping Profiles\\CustomerProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwBEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:39:50.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ABCDBankApplication.Api.csproj",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj",
+              "RelativeToolTip": "ABCDBankApplication.Api\\ABCDBankApplication.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T06:51:47.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Api\\appsettings.json",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\appsettings.json",
+              "RelativeToolTip": "ABCDBankApplication.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-16T10:38:25.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PersistenceServiceRegistration.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\PersistenceServiceRegistration.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Infrastructure\\PersistenceServiceRegistration.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\PersistenceServiceRegistration.cs",
+              "RelativeToolTip": "ABCDBankApplication.Infrastructure\\PersistenceServiceRegistration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:39:35.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\Repository\\CustomerRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Infrastructure\\Repository\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T05:07:02.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\Program.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Api\\Program.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Api\\Program.cs",
+              "RelativeToolTip": "ABCDBankApplication.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:47:31.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationServiceRegistration.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\ApplicationServiceRegistration.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\ApplicationServiceRegistration.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\ApplicationServiceRegistration.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\ApplicationServiceRegistration.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T06:41:34.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetCustomerQuery.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Queries\\GetCustomerQuery.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\Queries\\GetCustomerQuery.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Queries\\GetCustomerQuery.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\Queries\\GetCustomerQuery.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:45:16.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "StatusCode.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Constants\\StatusCode.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\Constants\\StatusCode.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Constants\\StatusCode.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\Constants\\StatusCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T04:34:30.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Entities\\Product.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Product.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:45:55.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "APIresponse.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Wrappers\\APIresponse.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\Wrappers\\APIresponse.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\Wrappers\\APIresponse.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\Wrappers\\APIresponse.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T04:32:10.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IAccountRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IAccountRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Persistance\\IAccountRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IAccountRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Persistance\\IAccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:11:29.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Persistance\\ICustomerRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\ICustomerRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Persistance\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:09:41.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\DTO\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Application\\DTO\\CustomerDto.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Application\\DTO\\CustomerDto.cs",
+              "RelativeToolTip": "ABCDBankApplication.Application\\DTO\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:31:15.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Account.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Account.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Entities\\Account.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Entities\\Account.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Entities\\Account.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:46:51.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ABCDBankApplication.Domain.csproj",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\ABCDBankApplication.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T04:38:37.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Persistance\\IGenericRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IGenericRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Persistance\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T04:56:25.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Infrastructure\\Repository\\GenericRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Infrastructure\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T11:27:48.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Domain\\Persistance\\IProductRepository.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Domain\\Persistance\\IProductRepository.cs",
+              "RelativeToolTip": "ABCDBankApplication.Domain\\Persistance\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T05:11:12.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BankDbContext.cs",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\BankDbContext.cs",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Infrastructure\\BankDbContext.cs",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\BankDbContext.cs",
+              "RelativeToolTip": "ABCDBankApplication.Infrastructure\\BankDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T10:33:41.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ABCDBankApplication.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj",
+              "ToolTip": "D:\\Experion 2025\\Specialization\\Dotnet\\CQRS\\CQRS-Full Implementation\\ABCDBankApplication\\ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj",
+              "RelativeToolTip": "ABCDBankApplication.Infrastructure\\ABCDBankApplication.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-16T10:32:14.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

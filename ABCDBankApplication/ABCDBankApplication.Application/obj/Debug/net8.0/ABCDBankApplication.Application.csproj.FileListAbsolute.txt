@@ -1,0 +1,32 @@
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.deps.json
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.pdb
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.csproj.AssemblyReference.cache
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.AssemblyInfoInputs.cache
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.AssemblyInfo.cs
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.csproj.CoreCompileInputs.cache
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBank.F86C6C9D.Up2Date
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\refint\ABCDBankApplication.Application.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.pdb
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ref\ABCDBankApplication.Application.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.deps.json
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Application.pdb
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.csproj.AssemblyReference.cache
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.AssemblyInfoInputs.cache
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.AssemblyInfo.cs
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.csproj.CoreCompileInputs.cache
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBank.F86C6C9D.Up2Date
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\refint\ABCDBankApplication.Application.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ABCDBankApplication.Application.pdb
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\obj\Debug\net8.0\ref\ABCDBankApplication.Application.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Infrastructure.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Application\bin\Debug\net8.0\ABCDBankApplication.Infrastructure.pdb

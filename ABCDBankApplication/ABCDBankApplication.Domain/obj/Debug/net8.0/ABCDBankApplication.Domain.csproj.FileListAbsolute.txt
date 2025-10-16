@@ -1,0 +1,22 @@
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.deps.json
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.AssemblyInfoInputs.cache
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.AssemblyInfo.cs
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.csproj.CoreCompileInputs.cache
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\refint\ABCDBankApplication.Domain.dll
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2024\Specialization\Dotnet\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ref\ABCDBankApplication.Domain.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.deps.json
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\bin\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.AssemblyInfoInputs.cache
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.AssemblyInfo.cs
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.csproj.CoreCompileInputs.cache
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\refint\ABCDBankApplication.Domain.dll
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ABCDBankApplication.Domain.pdb
+D:\Experion 2025\Specialization\Dotnet\CQRS\CQRS-Full Implementation\ABCDBankApplication\ABCDBankApplication.Domain\obj\Debug\net8.0\ref\ABCDBankApplication.Domain.dll

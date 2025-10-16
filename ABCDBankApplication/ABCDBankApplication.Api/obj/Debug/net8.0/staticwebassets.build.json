@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "+Yx/cyQUaN2o+8C6X7zwS4CW/jviqF32oCB/QlLC2Mo=",
+  "Source": "ABCDBankApplication.Api",
+  "BasePath": "_content/ABCDBankApplication.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
